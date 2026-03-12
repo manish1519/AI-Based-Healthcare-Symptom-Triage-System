@@ -1,0 +1,120 @@
+{
+  "patients": [
+    {
+      "id": "PAT-1773291611472",
+      "name": "JSON Test Patient",
+      "age": 42,
+      "gender": "Female",
+      "email": "json@example.com",
+      "createdAt": "2026-03-12T05:00:11.472Z"
+    },
+    {
+      "id": "PAT-1773291648045",
+      "name": "Final Test Patient",
+      "age": 55,
+      "gender": "Male",
+      "email": "final@example.com",
+      "createdAt": "2026-03-12T05:00:48.045Z"
+    },
+    {
+      "id": "PAT-1773291764430",
+      "name": "Manish as",
+      "age": 22,
+      "gender": "male",
+      "email": "manishas.1si23is407@gmail.com",
+      "phone": "09380091850",
+      "createdAt": "2026-03-12T05:02:44.430Z"
+    },
+    {
+      "id": "PAT-1773291863083",
+      "name": "manu",
+      "age": 21,
+      "gender": "male",
+      "email": "manu@gmail.com",
+      "phone": "123456",
+      "createdAt": "2026-03-12T05:04:23.083Z"
+    }
+  ],
+  "visits": [
+    {
+      "id": "VISIT-1773291611472",
+      "patientId": "PAT-1773291611472",
+      "symptoms": "[\"headache\",\"nausea\"]",
+      "durationDays": 2,
+      "triageCategory": "Consult Doctor",
+      "processingTime": 14,
+      "createdAt": "2026-03-12T05:00:11.472Z"
+    },
+    {
+      "id": "VISIT-1773291648045",
+      "patientId": "PAT-1773291648045",
+      "symptoms": "[\"chest pain\",\"fever\"]",
+      "durationDays": 1,
+      "triageCategory": "Emergency",
+      "processingTime": 2,
+      "createdAt": "2026-03-12T05:00:48.045Z"
+    },
+    {
+      "id": "VISIT-1773291764430",
+      "patientId": "PAT-1773291764430",
+      "symptoms": "[\"Fever\",\"Mild Cold\"]",
+      "durationDays": 2,
+      "triageCategory": "Self Care",
+      "processingTime": 4,
+      "createdAt": "2026-03-12T05:02:44.430Z"
+    },
+    {
+      "id": "VISIT-1773291863083",
+      "patientId": "PAT-1773291863083",
+      "symptoms": "[\"Severe Dizziness\"]",
+      "durationDays": 2,
+      "triageCategory": "Self Care",
+      "processingTime": 8,
+      "createdAt": "2026-03-12T05:04:23.083Z"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "SYM-1773291611476-0.09408129080771754",
+      "visitId": "VISIT-1773291611472",
+      "symptomName": "headache",
+      "createdAt": "2026-03-12T05:00:11.476Z"
+    },
+    {
+      "id": "SYM-1773291611476-0.09183897850251099",
+      "visitId": "VISIT-1773291611472",
+      "symptomName": "nausea",
+      "createdAt": "2026-03-12T05:00:11.476Z"
+    },
+    {
+      "id": "SYM-1773291648046-0.9771559190440967",
+      "visitId": "VISIT-1773291648045",
+      "symptomName": "chest pain",
+      "createdAt": "2026-03-12T05:00:48.046Z"
+    },
+    {
+      "id": "SYM-1773291648046-0.6273389222280911",
+      "visitId": "VISIT-1773291648045",
+      "symptomName": "fever",
+      "createdAt": "2026-03-12T05:00:48.046Z"
+    },
+    {
+      "id": "SYM-1773291764432-0.18008319720095134",
+      "visitId": "VISIT-1773291764430",
+      "symptomName": "Fever",
+      "createdAt": "2026-03-12T05:02:44.432Z"
+    },
+    {
+      "id": "SYM-1773291764432-0.1522950427747356",
+      "visitId": "VISIT-1773291764430",
+      "symptomName": "Mild Cold",
+      "createdAt": "2026-03-12T05:02:44.432Z"
+    },
+    {
+      "id": "SYM-1773291863085-0.040451170291178284",
+      "visitId": "VISIT-1773291863083",
+      "symptomName": "Severe Dizziness",
+      "createdAt": "2026-03-12T05:04:23.085Z"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "patients": [
+    {
+      "id": "PAT-1773295117143",
+      "name": "Real User Patient",
+      "age": 32,
+      "gender": "Female",
+      "email": "realuser@example.com",
+      "createdAt": "2026-03-12T05:58:37.143Z"
+    },
+    {
+      "id": "PAT-1773295335097",
+      "name": "Manish as",
+      "age": 22,
+      "gender": "male",
+      "email": "manishas.1si23is407@gmail.com",
+      "createdAt": "2026-03-12T06:02:15.097Z"
+    }
+  ],
+  "visits": [
+    {
+      "id": "VISIT-1773295117144",
+      "patientId": "PAT-1773295117143",
+      "symptoms": "[\"headache\",\"fever\"]",
+      "durationDays": 2,
+      "triageCategory": "Consult Doctor",
+      "processingTime": 9,
+      "createdAt": "2026-03-12T05:58:37.144Z"
+    },
+    {
+      "id": "VISIT-1773295335097",
+      "patientId": "PAT-1773295335097",
+      "symptoms": "[\"Severe Bleeding\"]",
+      "durationDays": 1,
+      "triageCategory": "Self Care",
+      "processingTime": 5,
+      "createdAt": "2026-03-12T06:02:15.097Z"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "SYM-1773295117144-0.3128861575988934",
+      "visitId": "VISIT-1773295117144",
+      "symptomName": "headache",
+      "createdAt": "2026-03-12T05:58:37.144Z"
+    },
+    {
+      "id": "SYM-1773295117144-0.18691793391164002",
+      "visitId": "VISIT-1773295117144",
+      "symptomName": "fever",
+      "createdAt": "2026-03-12T05:58:37.144Z"
+    },
+    {
+      "id": "SYM-1773295335097-0.31917824524317673",
+      "visitId": "VISIT-1773295335097",
+      "symptomName": "Severe Bleeding",
+      "createdAt": "2026-03-12T06:02:15.097Z"
+    }
+  ]
+}

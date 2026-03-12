@@ -1,0 +1,206 @@
+================================================================================
+  HEALTHCARE SYMPTOM TRIAGE SYSTEM - VS CODE SETUP
+================================================================================
+
+READ THIS FIRST - Then follow RUN_IN_VS_CODE.md for complete instructions
+
+================================================================================
+QUICK OVERVIEW (15-20 minutes total)
+================================================================================
+
+1. Open project in VS Code (2 min)
+2. Install dependencies (5 min)
+3. Create .env.local file (2 min)
+4. Set up database (2 min)
+5. Start dev server (1 min)
+6. Open in browser (1 min)
+7. Test the app (2 min)
+
+That's it! Your healthcare triage system is running.
+
+================================================================================
+WHAT YOU'LL HAVE
+================================================================================
+
+✓ Professional healthcare triage system
+✓ Rule-based symptom classification
+✓ Patient intake form
+✓ Analytics dashboard
+✓ PostgreSQL database (Neon)
+✓ 4 fully functional pages
+✓ Working API endpoints
+✓ Hot reload development environment
+
+================================================================================
+5-COMMAND QUICK START
+================================================================================
+
+1. pnpm install                  # Install dependencies
+2. Create .env.local             # Add your Neon database URL
+3. pnpm dev                      # Start development server
+4. Open http://localhost:3000   # View in browser
+5. Test with sample data        # Fill form and submit
+
+That's everything!
+
+================================================================================
+REQUIRED SOFTWARE
+================================================================================
+
+Before you start, make sure you have:
+
+□ VS Code - https://code.visualstudio.com
+□ Node.js v18+ - https://nodejs.org
+□ pnpm - npm install -g pnpm
+□ Neon Account - https://console.neon.tech (free)
+□ This project downloaded
+
+================================================================================
+FILE YOU NEED TO CREATE
+================================================================================
+
+Create this file in your project root: .env.local
+
+Add this line (get URL from Neon console):
+
+POSTGRES_URL="postgresql://user:password@host/database"
+
+This is required for the app to work!
+
+================================================================================
+DETAILED INSTRUCTIONS
+================================================================================
+
+For step-by-step guidance with screenshots and troubleshooting:
+
+→ Read: RUN_IN_VS_CODE.md
+
+For just commands (if you're experienced):
+
+→ Read: QUICK_START_VS_CODE.md
+
+For verification checklist:
+
+→ Read: SETUP_CHECKLIST.md
+
+For complete system documentation:
+
+→ Read: README.md
+
+================================================================================
+WHAT HAPPENS WHEN YOU RUN "pnpm dev"
+================================================================================
+
+Terminal shows:
+
+  ▲ Next.js 16.0.0
+  
+    ▼ Local:        http://localhost:3000
+      Environments: .env.local
+  
+   ✓ Ready in 2.5s
+
+Then your app is live at http://localhost:3000
+
+DO NOT close this terminal - the dev server runs here!
+
+================================================================================
+TEST YOUR SETUP
+================================================================================
+
+Once running, visit these URLs:
+
+http://localhost:3000/              Home page
+http://localhost:3000/triage        Triage form
+http://localhost:3000/demo          Demo (no database needed)
+http://localhost:3000/analytics     Analytics dashboard
+
+Test with:
+  Age: 35
+  Gender: Male
+  Symptoms: Chest Pain + Shortness of Breath
+  Temperature: 37.5
+  
+Expected: EMERGENCY classification
+
+================================================================================
+COMMON MISTAKES
+================================================================================
+
+❌ Forget to create .env.local file
+   → App won't connect to database
+   → Fix: Create the file with POSTGRES_URL
+
+❌ Close the terminal running "pnpm dev"
+   → Development server stops
+   → Fix: Run "pnpm dev" again
+
+❌ Don't wait for "pnpm install" to finish
+   → Missing packages/dependencies
+   → Fix: Let it complete fully (5 minutes)
+
+❌ Copy database URL incorrectly
+   → Database connection fails
+   → Fix: Get URL from Neon console again
+
+================================================================================
+KEYBOARD SHORTCUTS (VS CODE)
+================================================================================
+
+Ctrl + ` = Open/Close terminal
+Ctrl+S   = Save file
+Ctrl+P   = Find file
+Ctrl+,   = Settings
+Ctrl+/   = Comment code
+Ctrl+G   = Go to line
+
+================================================================================
+IF SOMETHING BREAKS
+================================================================================
+
+Browser shows blank page?
+  → Hard refresh: Ctrl+Shift+R
+
+Can't install dependencies?
+  → npm install -g pnpm (first install pnpm globally)
+
+Port 3000 already in use?
+  → pnpm dev -- -p 3001 (uses port 3001 instead)
+
+Database won't connect?
+  → Check .env.local exists
+  → Verify POSTGRES_URL is correct
+  → Run init-db.sql in Neon console
+
+Still stuck?
+  → Read RUN_IN_VS_CODE.md - Troubleshooting section
+
+================================================================================
+NEXT STEPS (after setup works)
+================================================================================
+
+1. Read README.md - Understand the system
+2. Edit lib/triage-rules.ts - Customize triage rules
+3. Add symptoms in components/triage-form.tsx
+4. Create API endpoints in app/api/
+5. Deploy to Vercel (when ready)
+
+================================================================================
+YOU'RE READY!
+================================================================================
+
+Next step: Read RUN_IN_VS_CODE.md
+
+It has:
+  • Complete step-by-step instructions
+  • Detailed explanations
+  • Screenshots references
+  • All troubleshooting solutions
+  • File structure guide
+  • Deployment instructions
+
+Go to that file now! 👇
+
+File: RUN_IN_VS_CODE.md
+
+================================================================================

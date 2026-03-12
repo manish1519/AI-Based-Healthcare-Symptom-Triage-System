@@ -1,0 +1,147 @@
+{
+  "patients": [
+    {
+      "id": "PAT-1773295117143",
+      "name": "Real User Patient",
+      "age": 32,
+      "gender": "Female",
+      "email": "realuser@example.com",
+      "createdAt": "2026-03-12T05:58:37.143Z"
+    },
+    {
+      "id": "PAT-1773295335097",
+      "name": "Manish as",
+      "age": 22,
+      "gender": "male",
+      "email": "manishas.1si23is407@gmail.com",
+      "createdAt": "2026-03-12T06:02:15.097Z"
+    },
+    {
+      "id": "PAT-1773295685112",
+      "name": "Test User Fix",
+      "age": 40,
+      "gender": "Male",
+      "email": "testfix@example.com",
+      "createdAt": "2026-03-12T06:08:05.112Z"
+    },
+    {
+      "id": "PAT-1773296048693",
+      "name": "patient 1",
+      "age": 26,
+      "gender": "female",
+      "email": "patient@gmail.com",
+      "createdAt": "2026-03-12T06:14:08.693Z"
+    },
+    {
+      "id": "PAT-1773307149958",
+      "name": "maruthi",
+      "age": 23,
+      "gender": "male",
+      "email": "man@gmail.com",
+      "createdAt": "2026-03-12T09:19:09.958Z"
+    }
+  ],
+  "visits": [
+    {
+      "id": "VISIT-1773295117144",
+      "patientId": "PAT-1773295117143",
+      "symptoms": "[\"headache\",\"fever\"]",
+      "durationDays": 2,
+      "triageCategory": "Consult Doctor",
+      "processingTime": 9,
+      "createdAt": "2026-03-12T05:58:37.144Z"
+    },
+    {
+      "id": "VISIT-1773295335097",
+      "patientId": "PAT-1773295335097",
+      "symptoms": "[\"Severe Bleeding\"]",
+      "durationDays": 1,
+      "triageCategory": "Self Care",
+      "processingTime": 5,
+      "createdAt": "2026-03-12T06:02:15.097Z"
+    },
+    {
+      "id": "VISIT-1773295685112",
+      "patientId": "PAT-1773295685112",
+      "symptoms": "[\"fever\",\"cough\"]",
+      "durationDays": 3,
+      "triageCategory": "Consult Doctor",
+      "processingTime": 2,
+      "createdAt": "2026-03-12T06:08:05.112Z"
+    },
+    {
+      "id": "VISIT-1773296048693",
+      "patientId": "PAT-1773296048693",
+      "symptoms": "[\"Sore Throat\",\"Ear Pain\"]",
+      "durationDays": 1,
+      "triageCategory": "Self Care",
+      "processingTime": 3,
+      "createdAt": "2026-03-12T06:14:08.693Z"
+    },
+    {
+      "id": "VISIT-1773307149958",
+      "patientId": "PAT-1773307149958",
+      "symptoms": "[\"Headache\",\"High Fever\"]",
+      "durationDays": 1,
+      "triageCategory": "Urgent",
+      "processingTime": 6,
+      "createdAt": "2026-03-12T09:19:09.958Z"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "SYM-1773295117144-0.3128861575988934",
+      "visitId": "VISIT-1773295117144",
+      "symptomName": "headache",
+      "createdAt": "2026-03-12T05:58:37.144Z"
+    },
+    {
+      "id": "SYM-1773295117144-0.18691793391164002",
+      "visitId": "VISIT-1773295117144",
+      "symptomName": "fever",
+      "createdAt": "2026-03-12T05:58:37.144Z"
+    },
+    {
+      "id": "SYM-1773295335097-0.31917824524317673",
+      "visitId": "VISIT-1773295335097",
+      "symptomName": "Severe Bleeding",
+      "createdAt": "2026-03-12T06:02:15.097Z"
+    },
+    {
+      "id": "SYM-1773295685112-0.1582773136480239",
+      "visitId": "VISIT-1773295685112",
+      "symptomName": "fever",
+      "createdAt": "2026-03-12T06:08:05.112Z"
+    },
+    {
+      "id": "SYM-1773295685112-0.5817048465174943",
+      "visitId": "VISIT-1773295685112",
+      "symptomName": "cough",
+      "createdAt": "2026-03-12T06:08:05.112Z"
+    },
+    {
+      "id": "SYM-1773296048693-0.2920581058902523",
+      "visitId": "VISIT-1773296048693",
+      "symptomName": "Sore Throat",
+      "createdAt": "2026-03-12T06:14:08.693Z"
+    },
+    {
+      "id": "SYM-1773296048693-0.6324803232066628",
+      "visitId": "VISIT-1773296048693",
+      "symptomName": "Ear Pain",
+      "createdAt": "2026-03-12T06:14:08.693Z"
+    },
+    {
+      "id": "SYM-1773307149958-0.5836974155335841",
+      "visitId": "VISIT-1773307149958",
+      "symptomName": "Headache",
+      "createdAt": "2026-03-12T09:19:09.959Z"
+    },
+    {
+      "id": "SYM-1773307149959-0.645560669284827",
+      "visitId": "VISIT-1773307149958",
+      "symptomName": "High Fever",
+      "createdAt": "2026-03-12T09:19:09.959Z"
+    }
+  ]
+}

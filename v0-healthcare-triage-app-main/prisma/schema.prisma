@@ -1,0 +1,53 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Patient {
+  id        Int      @id @default(autoincrement())
+  name      String
+  age       Int
+  gender    String
+  email     String?
+  phone     String?
+  createdAt DateTime @default(now())
+  
+  // Relations
+  visits    Visit[]
+  
+  @@map("patients")
+}
+
+model Visit {
+  id            Int      @id @default(autoincrement())
+  patientId     Int
+  symptoms      String   // JSON string of symptoms array
+  durationDays  Int
+  triageCategory String
+  processingTime Int?    // API response time in ms
+  createdAt     DateTime @default(now())
+  
+  // Relations
+  patient       Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  symptomLogs   SymptomLog[]
+  
+  @@map("visits")
+}
+
+model SymptomLog {
+  id         Int  @id @default(autoincrement())
+  visitId    Int
+  symptomName String
+  createdAt  DateTime @default(now())
+  
+  // Relations
+  visit       Visit @relation(fields: [visitId], references: [id], onDelete: Cascade)
+  
+  @@map("symptom_logs")
+}
